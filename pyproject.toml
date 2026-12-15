@@ -1,0 +1,20 @@
+[project]
+name = "diffreview"
+version = "0.1.0"
+description = "CLI that reviews Android git diffs using the Claude API"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "pydantic>=2.7",
+    "rich>=13.7",
+]
+
+[project.scripts]
+diffreview = "diffreview.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["diffreview"]

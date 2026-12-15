@@ -1,0 +1,13 @@
+diff --git a/app/src/main/java/com/example/Utils.kt b/app/src/main/java/com/example/Utils.kt
+--- a/app/src/main/java/com/example/Utils.kt
++++ b/app/src/main/java/com/example/Utils.kt
+@@ -1,5 +1,9 @@
++import android.content.Context
++
+ object Utils {
++    private var appContext: Context? = null
++
++    fun init(activityContext: Context) {
++        appContext = activityContext
++    }
+ }
